@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fake News Detection AI</title>
+</head>
+<body>
+
+<h2>Fake News Detection System</h2>
+
+<form method="post">
+    <textarea name="news" rows="6" cols="60" placeholder="Enter news text here"></textarea><br><br>
+    <button type="submit">Predict</button>
+</form>
+
+{% if result %}
+<h3>Prediction: {{ result }}</h3>
+{% endif %}
+
+</body>
+</html>
